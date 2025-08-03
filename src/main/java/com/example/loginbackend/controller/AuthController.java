@@ -14,7 +14,7 @@ import java.util.Map;
 
 @RestController
 @RequestMapping("/api/auth")
-@CrossOrigin(origins = "http://localhost:3000")
+@CrossOrigin(origins = {"http://localhost:3000", "https://my-app-frontend.vercel.app", "https://my-app-frontend-git-main-senalridmila.vercel.app"})
 public class AuthController {
     
     @Autowired
