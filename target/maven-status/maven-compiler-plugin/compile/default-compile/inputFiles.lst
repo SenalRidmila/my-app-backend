@@ -1,0 +1,11 @@
+E:\login\my-app\backend\src\main\java\com\example\loginbackend\controller\AuthController.java
+E:\login\my-app\backend\src\main\java\com\example\loginbackend\util\JwtUtil.java
+E:\login\my-app\backend\src\main\java\com\example\loginbackend\dto\RegisterRequest.java
+E:\login\my-app\backend\src\main\java\com\example\loginbackend\config\SecurityConfig.java
+E:\login\my-app\backend\src\main\java\com\example\loginbackend\entity\User.java
+E:\login\my-app\backend\src\main\java\com\example\loginbackend\repository\UserRepository.java
+E:\login\my-app\backend\src\main\java\com\example\loginbackend\dto\LoginRequest.java
+E:\login\my-app\backend\src\main\java\com\example\loginbackend\service\UserService.java
+E:\login\my-app\backend\src\main\java\com\example\loginbackend\config\MongoConfig.java
+E:\login\my-app\backend\src\main\java\com\example\loginbackend\dto\AuthResponse.java
+E:\login\my-app\backend\src\main\java\com\example\loginbackend\LoginBackendApplication.java
